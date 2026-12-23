@@ -12,9 +12,37 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Validate Markdown
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate repository structure
         run: |
           test -f README.md
           test -f labs/01-azure-devops-github.md
           test -f labs/09-cicd-yaml.md
-          echo "Markdown and repository structure validated"
+      - name: Validate test data
+        run: python data/validate.py
+      - name: Prepare package
+        run: |
+          mkdir -p package
+          cp README.md package/
+          cp -R labs package/
+      - name: Upload package
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab-package
+          path: package
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - name: Download package
+        uses: actions/download-artifact@v4
+        with:
+          name: lab-package
+          path: downloaded-package
+      - name: Validate staged package
+        run: test -f downloaded-package/README.md

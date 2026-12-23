@@ -1,0 +1,17 @@
+name: Task
+description: Задача лабораторного проекта
+labels: ["task"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что нужно выполнить
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Критерии приемки
+    validations:
+      required: true

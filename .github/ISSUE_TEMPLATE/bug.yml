@@ -1,0 +1,16 @@
+name: Bug
+description: Сообщение об ошибке
+labels: ["bug"]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Текущая ситуация
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ожидаемый результат
+    validations:
+      required: true

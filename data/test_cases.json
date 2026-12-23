@@ -1,0 +1,5 @@
+[
+  {"case":"valid-positive-stock","id":1,"expected":"accepted","stock":20},
+  {"case":"valid-zero-stock","id":4,"expected":"out-of-stock","stock":0},
+  {"case":"invalid-negative-price","id":999,"expected":"rejected","price":-1}
+]

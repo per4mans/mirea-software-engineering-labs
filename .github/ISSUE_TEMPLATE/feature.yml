@@ -1,0 +1,10 @@
+name: Feature
+description: Функциональная возможность
+labels: ["feature"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+    validations:
+      required: true
