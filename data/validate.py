@@ -17,5 +17,3 @@ assert any(case["case"] == "valid-positive-stock" for case in cases)
 assert any(case["case"] == "valid-zero-stock" for case in cases)
 assert any(case["case"] == "invalid-negative-price" for case in cases)
 print("Test data validation passed")
-
-assert False, "intentional CI failure check"
