@@ -1,0 +1,15 @@
+name: Self-hosted runner check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  runner-check:
+    runs-on: [self-hosted, lab]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Report runner
+        run: |
+          echo "Runner name: $RUNNER_NAME"
+          echo "Runner OS: $RUNNER_OS"
+          test -f README.md
