@@ -30,14 +30,14 @@ Azure и Azure DevOps resources намеренно не создавались. 
 - выполнен успешный run.
 
 ## Необходимо выполнить для полного GitHub-эквивалента
-- [ ] добавить build artifact;
-- [ ] добавить отдельный deploy job;
-- [ ] добавить environment `staging`;
-- [ ] настроить environment protection;
-- [ ] вынести секреты в GitHub Secrets;
+- [x] добавить build artifact;
+- [x] добавить отдельный deploy job;
+- [x] добавить environment `staging`;
+- [x] настроить required reviewer и wait timer;
+- [ ] вынести реальные secrets в GitHub Secrets;
 - [ ] не хранить credentials в YAML;
-- [ ] задокументировать платформу/CD target;
-- [ ] выполнить run и сохранить logs.
+- [ ] задокументировать реальный внешний платформу/CD target;
+- [x] выполнить run и сохранить logs.
 
 ## Безопасный шаблон
 ```yaml
@@ -65,4 +65,4 @@ jobs:
 
 Не публикуйте реальные Azure credentials. Для реального Azure deployment нужен отдельный запрос и разрешение на Azure — оно противоречит текущему ограничению.
 
-Статус: CI YAML выполнен; CD/deployment не завершен.
+Статус: CI YAML, artifact flow и staging approval выполнены; реальный внешний deployment не завершен.

@@ -21,10 +21,10 @@
 - process permissions — repository/project permissions.
 
 ## Выполнить в GitHub
-- [ ] создать Project views `Board`, `Table`, `Roadmap`;
-- [ ] создать custom fields `Priority`, `Area`, `Estimate`;
-- [ ] создать labels `epic`, `feature`, `bug`, `task`;
-- [ ] создать Issue templates;
+- [ ] создать и подтвердить Project views `Board`, `Table`, `Roadmap`;
+- [x] создать custom fields `Priority`, `Area`, `Estimate`;
+- [x] создать labels `epic`, `feature`, `bug`, `task`;
+- [x] создать Issue templates;
 - [ ] создать board columns с использованием Status;
 - [ ] настроить filters для Critical/Normal/Low;
 - [ ] задокументировать правила workflow.
@@ -33,10 +33,10 @@
 Добавьте `.github/ISSUE_TEMPLATE/bug.yml`, `feature.yml`, `task.yml`, если требуется преподавателем.
 
 ## Чек-лист контроля
-- [ ] Board отображает Status.
-- [ ] Table содержит assignee и due date.
-- [ ] Roadmap содержит milestones.
-- [ ] В репозитории есть templates.
-- [ ] Отличия от Azure process задокументированы.
+- [ ] Board view подтвержден в интерфейсе.
+- [ ] Table view содержит assignee и due date.
+- [ ] Roadmap view подтвержден в интерфейсе.
+- [x] В репозитории есть templates.
+- [x] Отличия от Azure process задокументированы.
 
 Статус: структура Project создана; детальная конфигурация требует действий через интерфейс.

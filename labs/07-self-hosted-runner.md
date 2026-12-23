@@ -33,14 +33,14 @@
 Не публиковать runner token/PAT. Не запускать недоверенные workflows на самодельном runner, который имеет доступ к секретам. Самостоятельный runner на общем устройстве не рекомендуется.
 
 ## Что сделать в GitHub
-- [ ] проверить workflow на `ubuntu-latest`;
+- [x] проверить hosted workflow на `ubuntu-latest`;
+- [x] подготовить workflow-шаблон для self-hosted runner;
 - [ ] при наличии разрешенного устройства настроить self-hosted runner;
-- [ ] присвоить labels;
-- [ ] настроить workflow `runs-on: [self-hosted, label]`;
-- [ ] выполнить тестовый job;
+- [ ] присвоить и подтвердить labels;
+- [ ] выполнить тестовый job на реальном runner;
 - [ ] удалить/отключить runner после лабораторной;
 
 ## Проверка
 Проверьте вкладку `Settings → Actions → Runners` и журнал workflow.
 
-Статус: hosted runner CI уже используется; self-hosted runner не настроен без устройства/разрешения.
+Статус: hosted runner CI используется и workflow-шаблон готов; реальный self-hosted runner не настроен без разрешенного устройства.

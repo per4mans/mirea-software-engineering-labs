@@ -27,12 +27,12 @@
 - Actions run завершился `success`.
 
 ## Расширить как ТЗ
-- [ ] добавить отдельный build job;
-- [ ] добавить test job;
-- [ ] использовать зависимости `needs`;
-- [ ] проверить успешный run;
-- [ ] создать намеренно failing change и проверить failed run;
-- [ ] исправить change и проверить повторный success;
+- [x] отдельные jobs `validate` и `deploy`;
+- [x] test-этап с Python validator;
+- [x] использовать зависимости `needs`;
+- [x] проверить успешный run;
+- [x] зафиксировать intentional failing run;
+- [x] проверить fix-run success;
 - [ ] сохранить ссылки на run и logs.
 
 ## Пример структуры

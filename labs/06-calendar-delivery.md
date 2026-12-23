@@ -18,9 +18,9 @@
 - календарь поставок — dates в Project + Milestones.
 
 ## Выполнить
-- [ ] создать Milestones с датами начала/окончания;
+- [x] создать Milestones с датами окончания;
 - [ ] задать start/due date у Issues;
-- [ ] включить Roadmap view;
+- [ ] включить и подтвердить Roadmap view;
 - [ ] сгруппировать по milestone/team;
 - [ ] задать зависимости в описании или linked Issues;
 - [ ] проверить критический путь;

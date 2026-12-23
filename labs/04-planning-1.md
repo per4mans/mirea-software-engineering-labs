@@ -28,16 +28,18 @@
 ## Выполненная подготовка
 - GitHub Project создан;
 - 9 лабораторных Issues созданы и добавлены в Project.
+- Создан Epic Issue модернизации Parts Unlimited и дочерние Issues.
+- Созданы Milestones и fields `Priority`, `Area`, `Estimate`.
 
 ## Нужно заполнить
-- [ ] создать Epic Issue с описанием Parts Unlimited;
-- [ ] создать дочерние Issues;
-- [ ] назначить labels `epic`, `feature`, `bug`, `task`;
-- [ ] создать Milestones-аналоги спринтов;
-- [ ] назначить due date;
-- [ ] настроить Project fields Status/Priority/Size;
-- [ ] настроить Board view;
-- [ ] назначить исполнителей;
+- [x] создать Epic Issue с описанием Parts Unlimited;
+- [x] создать дочерние Issues;
+- [x] назначить/создать labels `epic`, `feature`, `bug`, `task`;
+- [x] создать Milestones-аналоги этапов;
+- [ ] назначить assignees конкретным пользователям;
+- [ ] заполнить значения `Priority`, `Area`, `Estimate`;
+- [ ] создать и подтвердить Board view;
+- [ ] назначить due date конкретным Issues;
 - [ ] перемещать Issues по Status.
 
 ## Предлагаемая структура
@@ -48,4 +50,4 @@
 5. Task: тестовые данные.
 6. Task: CI.
 
-Статус: каркас готов, детальная иерархия/backlog требует заполнения в GitHub.
+Статус: каркас backlog и планирования создан; заполнение Project values, assignees и UI views требует ручной проверки.
