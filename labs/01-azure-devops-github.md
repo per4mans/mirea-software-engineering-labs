@@ -37,3 +37,8 @@
 - Project: https://github.com/users/per4mans/projects/1
 
 Статус: частично выполнено по GitHub-эквиваленту; Azure не выполнялся согласно ограничению.
+
+## Подтвержденные артефакты
+- репозиторий и README;
+- GitHub Project;
+- скриншот репозитория: [screenshots/01-repository.png](../screenshots/01-repository.png).

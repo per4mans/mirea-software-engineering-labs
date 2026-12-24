@@ -51,3 +51,8 @@
 6. Task: CI.
 
 Статус: каркас backlog и планирования создан; заполнение Project values, assignees и UI views требует ручной проверки.
+
+## Подтвержденные артефакты
+- Project с laboratory и backlog items;
+- Issues, Epic и дочерние задачи;
+- assignees и Priority/Area/Estimate.

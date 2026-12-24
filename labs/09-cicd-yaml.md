@@ -66,3 +66,9 @@ jobs:
 Не публикуйте реальные Azure credentials. Для реального Azure deployment нужен отдельный запрос и разрешение на Azure — оно противоречит текущему ограничению.
 
 Статус: CI YAML, artifact flow и staging approval выполнены; реальный внешний deployment не завершен.
+
+## Подтвержденные артефакты
+- CI workflow;
+- Pages workflow и GitHub Pages;
+- staging environment;
+- скриншот Pages: [screenshots/04-pages.png](../screenshots/04-pages.png).

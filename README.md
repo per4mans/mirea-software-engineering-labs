@@ -32,3 +32,14 @@ GitHub-эквивалент прикрепленных лабораторных 
 7. [Обработчик сборочной линии](labs/07-self-hosted-runner.md)
 8. [Непрерывная интеграция](labs/08-continuous-integration.md)
 9. [CI/CD YAML](labs/09-cicd-yaml.md)
+
+## Скриншоты
+
+Реальные публичные страницы репозитория зафиксированы в папке [screenshots/](screenshots/):
+
+- [репозиторий](screenshots/01-repository.png);
+- [Actions](screenshots/02-actions.png);
+- [Wiki](screenshots/03-wiki.png);
+- [GitHub Pages](screenshots/04-pages.png).
+
+Project не добавлен в виде скриншота: в браузере Safari без входа в аккаунт открывался 404 страницы проектов. Фактические views проверены через GitHub API.

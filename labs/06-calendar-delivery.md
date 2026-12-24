@@ -36,3 +36,9 @@
 
 ## Результат
 Сохраните ссылку на Roadmap и скриншот/экспорт графика в отчете.
+
+## Подтвержденные артефакты
+- три Milestones;
+- Laboratory Issues назначены на Milestones;
+- Project Roadmap view создан;
+- Start date/Target date не заполнены через доступные проверки API.

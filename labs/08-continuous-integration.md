@@ -62,3 +62,9 @@ jobs:
 - run: https://github.com/per4mans/mirea-software-engineering-labs/actions/runs/51422362128.
 
 Статус: базовая CI выполнена; failing/success scenarios требуют фиксации.
+
+## Подтвержденные артефакты
+- `.github/workflows/ci.yml`;
+- successful CI runs;
+- failure run и subsequent success run;
+- скриншот Actions: [screenshots/02-actions.png](../screenshots/02-actions.png).

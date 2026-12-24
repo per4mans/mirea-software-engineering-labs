@@ -44,3 +44,9 @@
 Проверьте вкладку `Settings → Actions → Runners` и журнал workflow.
 
 Статус: hosted runner CI используется и workflow-шаблон готов; реальный self-hosted runner не настроен без разрешенного устройства.
+
+## Подтвержденные артефакты
+- hosted CI;
+- runner `MacBook-Air-amort`, status online;
+- label `lab`;
+- успешный run self-hosted runner workflow.
